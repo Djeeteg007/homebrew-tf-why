@@ -1,28 +1,28 @@
 class TfWhy < Formula
   desc "Explain Terraform plan changes in human language with risk scoring"
   homepage "https://github.com/djeeteg007/tf-why"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/djeeteg007/tf-why/releases/download/v#{version}/tf-why_#{version}_darwin_arm64.tar.gz"
-      sha256 "bb100f1c8722d5487ab37ec1bd6a5b4c345111b5e05780c60f9a7f81a39cf140"
+      sha256 "da5dcf885ef4806c4e0df6e27bd701fc1420d796fc98493ec61ccfd7ef32ff10"
     end
     on_intel do
       url "https://github.com/djeeteg007/tf-why/releases/download/v#{version}/tf-why_#{version}_darwin_amd64.tar.gz"
-      sha256 "fe1a0d53507811b8c86f9fa8371571db476e3f7a666ef3a1fc1b47f36fdc33ec"
+      sha256 "aec488fa0b199c00863bc0b2e3427696145c8042ad4cef769e8b7db55398003f"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/djeeteg007/tf-why/releases/download/v#{version}/tf-why_#{version}_linux_arm64.tar.gz"
-      sha256 "702478d29c4d6f04f595bad36ab818c3e8c516ac3e0200342753000230913bde"
+      sha256 "c5b4a8b3e92a6fdaab9c7463f8f1524afd1d58f3dd5e03592659aeffc2586781"
     end
     on_intel do
       url "https://github.com/djeeteg007/tf-why/releases/download/v#{version}/tf-why_#{version}_linux_amd64.tar.gz"
-      sha256 "d10ef963ad4c54bd4a890371108084ece694b765fedf6f200c2caa5fd00e7961"
+      sha256 "2097dc3339b1d33676fe39982cc90805f84d3d30dee73b84c49dfc9c9d4169eb"
     end
   end
 
